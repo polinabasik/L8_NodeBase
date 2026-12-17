@@ -1,0 +1,23 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 8: Node.js base",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --exec \"node --env-file=.env.development\" index.js",
+    "build": "nodemon --exec \"node --env-file=.env.production\" index.js",
+    "deploy": "nodemon --exec \"node --env-file=.env.domain\" index.js",
+    "hash": "node hash.js",
+    "use": "node use.js"
+  },
+  "keywords": [],
+  "author": "Имя Фамилия",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
